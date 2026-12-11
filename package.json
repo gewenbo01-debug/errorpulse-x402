@@ -1,0 +1,28 @@
+{
+  "name": "errorpulse-x402",
+  "version": "1.0.0",
+  "description": "2KB Sentry Alternative & Deterministic JS/Node Stack-Trace Triage API (Fingerprint, Root-Cause Patch Hints, Self-Hosted Collector Kit, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "errorpulse-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "error-tracking",
+    "sentry-alternative",
+    "javascript",
+    "stack-trace",
+    "observability",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
