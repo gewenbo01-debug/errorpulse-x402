@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/errorpulse-x402",
   "title": "ErrorPulse x402 — 2KB Sentry Alternative & JS Stack-Trace Triage",
-  "description": "Fingerprint JS/Node stack traces, generate <2KB browser error SDKs, and triage root causes via MCP & x402.",
+  "description": "Fingerprint JS/Node stack traces, build <2KB browser error SDKs & triage crashes via MCP/x402.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/errorpulse-x402",
     "source": "github"
