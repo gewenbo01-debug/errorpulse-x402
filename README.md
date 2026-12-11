@@ -1,5 +1,7 @@
 # ErrorPulse x402 ⚡
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-errorpulse-x402-a414c8f9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-errorpulse-x402-a414c8f9)
+
 > **2KB Sentry Alternative & Deterministic JS/Node Stack-Trace Triage API** — Fingerprint crashes, strip dynamic IDs, generate a `<2KB` zero-dependency browser SDK, and self-host your collector on Cloudflare Workers or Docker.
 
 - **Live Studio:** [https://error.psyverse.fun](https://error.psyverse.fun)
